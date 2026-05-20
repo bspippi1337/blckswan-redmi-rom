@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<defs>
+<linearGradient id="n" x1="0" x2="1"><stop stop-color="#00f5ff"/><stop offset=".5" stop-color="#d000ff"/><stop offset="1" stop-color="#ff2b7a"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+.bg{fill:#02030a}.t{font:900 92px monospace;letter-spacing:10px;fill:url(#n);filter:url(#g)}
+.s{font:700 24px monospace;fill:#d9fbff;letter-spacing:4px}.m{font:600 17px monospace;fill:#88fbff}
+.scan{animation:scan 3s linear infinite}.blink{animation:blink 1s steps(2) infinite}.float{animation:float 4s ease-in-out infinite}
+@keyframes scan{from{transform:translateY(-420px)}to{transform:translateY(420px)}}@keyframes blink{50%{opacity:.1}}@keyframes float{50%{transform:translateY(-14px)}}
+</style>
+</defs>
+<rect class="bg" width="1400" height="420"/>
+<path d="M0 330C240 250 340 400 540 300S820 110 1040 220s250-20 360-90v290H0z" fill="#00f5ff" opacity=".08"/>
+<g class="float" transform="translate(1035 55)">
+<circle cx="120" cy="120" r="105" fill="none" stroke="url(#n)" stroke-width="4" filter="url(#g)"/>
+<path d="M54 206c84-25 115-99 64-172 68 49 104 103 111 172-44-32-88-37-175 0z" fill="#03030b" stroke="#00f5ff" stroke-width="5" filter="url(#g)"/>
+<circle cx="92" cy="137" r="7" fill="#ff2b7a" filter="url(#g)"/>
+<path d="M78 229h126M96 249h86" stroke="#ff2b7a" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="70" y="160" class="t">BLCKSWAN</text>
+<text x="75" y="210" class="s">REDMI ROM FORGE // NODE-42 // 1337 EDITION</text>
+<text x="78" y="270" class="m">$ build --gsi --overlay --de-bloat --black-swan-mode <tspan class="blink">█</tspan></text>
+<text x="78" y="305" class="m">safe first • stylish always • flash nothing blind</text>
+<g class="scan"><rect width="1400" height="38" fill="#fff" opacity=".05"/><line y1="38" x2="1400" y2="38" stroke="#00f5ff"/></g>
+<path d="M0 386H1400" stroke="url(#n)" stroke-width="3" filter="url(#g)"/>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center"><img src="branding/blckswan-banner.svg" alt="BLCKSWAN Redmi ROM"></p>
+
+[![Build BLCKSWAN ROM Pack](https://github.com/bspippi1337/blckswan-redmi-rom/actions/workflows/build.yml/badge.svg)](https://github.com/bspippi1337/blckswan-redmi-rom/actions/workflows/build.yml)
+
 # BLCKSWAN Redmi ROM
 
 A GitHub-built BLCKSWAN ROM factory for Redmi/HyperOS devices.
